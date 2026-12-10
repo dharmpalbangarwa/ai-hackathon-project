@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+# ai-hackathon-project
+HCL AI HACKATHON
+=======
 # ResearchIQ — Multimodal AI Research Paper Assistant
 
 **ResearchIQ** is a grounded, multimodal RAG assistant for exploring, comparing, and synthesizing technical research papers with verifiable citations (`[PaperID, Page X, Fig/Table Y]`), figure/table reasoning, two-stage document pruning, and prompt-injection defense.
@@ -70,32 +74,6 @@ flowchart TD
 
 ## Setup & Run Instructions
 
-1. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
-2. **Configure environment variables:**
-   Copy `.env.example` to `.env` and add your API key locally.
-3. **Place the 8 PDFs** listed in `paper_catalogue.csv` inside `papers/` (gitignored).
-4. **Start the FastAPI backend:**
-   ```bash
-   uvicorn api:app --host 0.0.0.0 --port 8000
-   ```
-5. **Start the Streamlit UI:**
-   ```bash
-   streamlit run app.py
-   ```
-6. **Run automated unit & smoke tests:**
-   ```bash
-   python tests/test_smoke.py
-   ```
-7. **Run the 15-question evaluation suite (live API):**
-   Set `USE_MOCK = False` in `eval/evaluate.py` and run:
-   ```bash
-   python eval/evaluate.py
-   ```
-
----
 
 ## Quantitative Evaluation Summary (`eval/eval_set.json`)
 
@@ -120,3 +98,4 @@ Evaluated across 15 labelled questions: 4 single-paper factual, 4 cross-paper co
 
 - **Zero Secrets & Copyright Safety:** `.env` and `papers/*.pdf` are excluded via `.gitignore`. All 8 papers are publicly accessible open-access papers documented in `paper_catalogue.csv`.
 - **AI Assistance Disclosure:** AI coding assistants were used during development for scaffolding, guardrail pattern drafting, documentation formatting, and evaluation script structure; all architecture decisions, paper selection, verification tests, and live integration were executed and validated by the team.
+>>>>>>> c5c8951317baae40d30feaf01cdc5fb866c54178
